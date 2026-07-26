@@ -15,6 +15,9 @@
     "libraryLayout": "LIST",
     "playerLayout": "STANDARD",
     "background": "NONE",
-    "effects": []
+    "effects": [],
+    "typography": { "contentFont": "SANS", "utilityFont": "MONO" },
+    "chrome": { "borderWidthDp": 1, "cornerRadiusDp": 12, "fill": "PANEL", "shadow": "SOFT" },
+    "icons": { "set": "SYMBOLS" }
   }
 }

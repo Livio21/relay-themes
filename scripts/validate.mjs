@@ -20,6 +20,11 @@ for (const directory of names.filter((entry) => entry.isDirectory())) {
   if (presentation.background === "ASSET" && !presentation.backgroundAsset) throw new Error(`${directory.name}: asset background requires backgroundAsset`);
   if (presentation.background !== "ASSET" && presentation.backgroundAsset != null) throw new Error(`${directory.name}: backgroundAsset is only valid for asset backgrounds`);
   if ((presentation.effects ?? []).length > 4 || (presentation.effects ?? []).some((effect) => !["GRAIN", "VIGNETTE", "GRAYSCALE", "DUOTONE", "BLUR"].includes(effect.kind) || !(effect.strength >= 0 && effect.strength <= 1))) throw new Error(`${directory.name}: invalid effect`);
+  const typography = presentation.typography ?? {};
+  if (!["SANS", "SERIF", "MONO"].includes(typography.contentFont ?? "SANS") || !["SANS", "SERIF", "MONO"].includes(typography.utilityFont ?? "MONO")) throw new Error(`${directory.name}: invalid typography`);
+  const chrome = presentation.chrome ?? {};
+  if (!Number.isInteger(chrome.borderWidthDp ?? 1) || !["OUTLINE", "PANEL"].includes(chrome.fill ?? "OUTLINE") || !["NONE", "SOFT", "HARD"].includes(chrome.shadow ?? "NONE") || !Number.isInteger(chrome.cornerRadiusDp ?? 0) || (chrome.borderWidthDp ?? 1) < 0 || (chrome.borderWidthDp ?? 1) > 3 || (chrome.cornerRadiusDp ?? 0) < 0 || (chrome.cornerRadiusDp ?? 0) > 24) throw new Error(`${directory.name}: invalid chrome`);
+  if (!["TEXT", "SYMBOLS"].includes((presentation.icons ?? {}).set ?? "TEXT")) throw new Error(`${directory.name}: invalid icon set`);
 }
 
 console.log(`Validated ${ids.size} Relay theme pack(s).`);

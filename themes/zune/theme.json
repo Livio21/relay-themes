@@ -18,6 +18,9 @@
     "effects": [
       { "kind": "GRAIN", "strength": 0.2 },
       { "kind": "VIGNETTE", "strength": 0.3 }
-    ]
+    ],
+    "typography": { "contentFont": "SANS", "utilityFont": "SANS" },
+    "chrome": { "borderWidthDp": 2, "cornerRadiusDp": 0, "fill": "OUTLINE", "shadow": "NONE" },
+    "icons": { "set": "TEXT" }
   }
 }

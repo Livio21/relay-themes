@@ -2,7 +2,7 @@
 
 Community-maintained, data-only theme packs for [Relay](https://github.com/Livio21/Relay).
 
-Each directory in `themes/` contains one `theme.json`. Packs may set Relay's color tokens and choose only host-rendered layouts, artwork bleed, and bounded effects. They cannot include executable code, scripts, fonts, remote assets, or shaders.
+Each directory in `themes/` contains one `theme.json`. Packs may set Relay's color tokens and choose host-rendered layouts, artwork bleed, bounded effects, system font families, borders, radius, fills, shadows, and built-in control symbols. They cannot include executable code, CSS, scripts, font files, remote assets, or shaders.
 
 ## Add a theme
 
