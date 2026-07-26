@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "relay.theme.material3",
+  "name": "Material 3 Dark",
+  "colors": {
+    "ink": "#141218",
+    "panel": "#1D1B20",
+    "line": "#49454F",
+    "paper": "#E6E1E5",
+    "muted": "#CAC4D0",
+    "signal": "#D0BCFF",
+    "danger": "#F2B8B5"
+  },
+  "presentation": {
+    "libraryLayout": "LIST",
+    "playerLayout": "STANDARD",
+    "background": "NONE",
+    "effects": []
+  }
+}

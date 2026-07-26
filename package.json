@@ -1,0 +1,7 @@
+{
+  "name": "relay-themes",
+  "private": true,
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  }
+}
